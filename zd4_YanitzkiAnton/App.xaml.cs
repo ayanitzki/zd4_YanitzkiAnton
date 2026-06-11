@@ -15,19 +15,7 @@ namespace zd4_YanitzkiAnton
         {
             InitializeComponent();
 
-            // Создаем контейнер с вкладками
-            var tabbedPage = new TabbedPage
-            {
-                BarBackgroundColor = Color.White,
-                BarTextColor = Color.Black
-            };
-
-            // Добавляем две страницы внутрь вкладок
-            tabbedPage.Children.Add(new CreditCalculatorPage { Title = "Кредитный калькулятор" });
-            tabbedPage.Children.Add(new CurrencyRatesPage { Title = "Курсы валют" });
-
-            // Назначаем созданные вкладки главным экраном приложения
-            MainPage = tabbedPage;
+            MainPage = new NavigationPage(new zd4_YanitzkiAnton.Views.WelcomePage());
         }
 
         protected override void OnStart()

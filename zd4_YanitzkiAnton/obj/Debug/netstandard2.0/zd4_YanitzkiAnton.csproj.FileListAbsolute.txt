@@ -20,3 +20,7 @@ C:\Users\st310-12\Desktop\Yanitzki\zd4_YanitzkiAnton\zd4_YanitzkiAnton\obj\Debug
 C:\Users\st310-12\Desktop\Yanitzki\zd4_YanitzkiAnton\zd4_YanitzkiAnton\obj\Debug\netstandard2.0\zd4_YanitzkiAnton.dll
 C:\Users\st310-12\Desktop\Yanitzki\zd4_YanitzkiAnton\zd4_YanitzkiAnton\obj\Debug\netstandard2.0\refint\zd4_YanitzkiAnton.dll
 C:\Users\st310-12\Desktop\Yanitzki\zd4_YanitzkiAnton\zd4_YanitzkiAnton\obj\Debug\netstandard2.0\zd4_YanitzkiAnton.pdb
+C:\Users\st310-12\Desktop\Yanitzki\zd4_YanitzkiAnton\zd4_YanitzkiAnton\obj\Debug\netstandard2.0\Views\MainPage.xaml.g.cs
+C:\Users\st310-12\Desktop\Yanitzki\zd4_YanitzkiAnton\zd4_YanitzkiAnton\obj\Debug\netstandard2.0\Views\styles.css.g.cs
+C:\Users\st310-12\Desktop\Yanitzki\zd4_YanitzkiAnton\zd4_YanitzkiAnton\obj\Debug\netstandard2.0\zd4_YanitzkiAnton.sourcelink.json
+C:\Users\st310-12\Desktop\Yanitzki\zd4_YanitzkiAnton\zd4_YanitzkiAnton\obj\Debug\netstandard2.0\Views\WelcomePage.xaml.g.cs

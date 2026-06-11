@@ -1,0 +1,21 @@
+﻿contentpage{
+    background-color: #22252A;
+}
+
+.welcomeHeader{
+    color: white;
+    font-size: 28;
+}
+
+.SignInButton{
+    background-color: #E91E63;
+    color: white;
+    font-size: 16;
+    height: 45;
+    border-radius: 20;
+}
+
+label{
+    font-size: 16;
+    color: white;
+}

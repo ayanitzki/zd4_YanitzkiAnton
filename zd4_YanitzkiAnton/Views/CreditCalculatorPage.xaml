@@ -3,6 +3,9 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="zd4_YanitzkiAnton.Views.CreditCalculatorPage"
              BackgroundColor="White">
+    <ContentPage.Resources>
+        <StyleSheet Source="styles.css"/>
+    </ContentPage.Resources>
     <ScrollView>
         <StackLayout Padding="20" Spacing="15">
 

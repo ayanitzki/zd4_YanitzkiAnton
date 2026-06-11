@@ -12,9 +12,16 @@ namespace zd4_YanitzkiAnton.Views
     [XamlCompilation(XamlCompilationOptions.Compile)]
     public partial class CreditCalculatorPage : ContentPage
     {
+        public CreditCalculatorPage(string lastname)
+        {
+            InitializeComponent();
+
+            Title = $"Привет, {lastname}";
+        }
         public CreditCalculatorPage()
         {
             InitializeComponent();
+
         }
         private void OnSliderValueChanged(object sender, ValueChangedEventArgs e)
         {
