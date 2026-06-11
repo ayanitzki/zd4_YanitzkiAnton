@@ -1,0 +1,115 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\st310-12\\Desktop\\Yanitzki\\zd4_YanitzkiAnton\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1C874683-F073-485D-B3CA-6F37E42D40BE}|zd4_YanitzkiAnton\\zd4_YanitzkiAnton.csproj|c:\\users\\st310-12\\desktop\\yanitzki\\zd4_yanitzkianton\\zd4_yanitzkianton\\views\\creditcalculatorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C874683-F073-485D-B3CA-6F37E42D40BE}|zd4_YanitzkiAnton\\zd4_YanitzkiAnton.csproj|solutionrelative:zd4_yanitzkianton\\views\\creditcalculatorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C874683-F073-485D-B3CA-6F37E42D40BE}|zd4_YanitzkiAnton\\zd4_YanitzkiAnton.csproj|c:\\users\\st310-12\\desktop\\yanitzki\\zd4_yanitzkianton\\zd4_yanitzkianton\\views\\currencyratespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C874683-F073-485D-B3CA-6F37E42D40BE}|zd4_YanitzkiAnton\\zd4_YanitzkiAnton.csproj|solutionrelative:zd4_yanitzkianton\\views\\currencyratespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C874683-F073-485D-B3CA-6F37E42D40BE}|zd4_YanitzkiAnton\\zd4_YanitzkiAnton.csproj|c:\\users\\st310-12\\desktop\\yanitzki\\zd4_yanitzkianton\\zd4_yanitzkianton\\views\\creditcalculatorpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{1C874683-F073-485D-B3CA-6F37E42D40BE}|zd4_YanitzkiAnton\\zd4_YanitzkiAnton.csproj|solutionrelative:zd4_yanitzkianton\\views\\creditcalculatorpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C874683-F073-485D-B3CA-6F37E42D40BE}|zd4_YanitzkiAnton\\zd4_YanitzkiAnton.csproj|c:\\users\\st310-12\\desktop\\yanitzki\\zd4_yanitzkianton\\zd4_yanitzkianton\\views\\currencyratespage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{1C874683-F073-485D-B3CA-6F37E42D40BE}|zd4_YanitzkiAnton\\zd4_YanitzkiAnton.csproj|solutionrelative:zd4_yanitzkianton\\views\\currencyratespage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C874683-F073-485D-B3CA-6F37E42D40BE}|zd4_YanitzkiAnton\\zd4_YanitzkiAnton.csproj|c:\\users\\st310-12\\desktop\\yanitzki\\zd4_yanitzkianton\\zd4_yanitzkianton\\app.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{1C874683-F073-485D-B3CA-6F37E42D40BE}|zd4_YanitzkiAnton\\zd4_YanitzkiAnton.csproj|solutionrelative:zd4_yanitzkianton\\app.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CurrencyRatesPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-12\\Desktop\\Yanitzki\\zd4_YanitzkiAnton\\zd4_YanitzkiAnton\\Views\\CurrencyRatesPage.xaml.cs",
+              "RelativeDocumentMoniker": "zd4_YanitzkiAnton\\Views\\CurrencyRatesPage.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-12\\Desktop\\Yanitzki\\zd4_YanitzkiAnton\\zd4_YanitzkiAnton\\Views\\CurrencyRatesPage.xaml.cs",
+              "RelativeToolTip": "zd4_YanitzkiAnton\\Views\\CurrencyRatesPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T06:00:39.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreditCalculatorPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-12\\Desktop\\Yanitzki\\zd4_YanitzkiAnton\\zd4_YanitzkiAnton\\Views\\CreditCalculatorPage.xaml.cs",
+              "RelativeDocumentMoniker": "zd4_YanitzkiAnton\\Views\\CreditCalculatorPage.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-12\\Desktop\\Yanitzki\\zd4_YanitzkiAnton\\zd4_YanitzkiAnton\\Views\\CreditCalculatorPage.xaml.cs",
+              "RelativeToolTip": "zd4_YanitzkiAnton\\Views\\CreditCalculatorPage.xaml.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAkwFwAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T06:00:38.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreditCalculatorPage.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-12\\Desktop\\Yanitzki\\zd4_YanitzkiAnton\\zd4_YanitzkiAnton\\Views\\CreditCalculatorPage.xaml",
+              "RelativeDocumentMoniker": "zd4_YanitzkiAnton\\Views\\CreditCalculatorPage.xaml",
+              "ToolTip": "C:\\Users\\st310-12\\Desktop\\Yanitzki\\zd4_YanitzkiAnton\\zd4_YanitzkiAnton\\Views\\CreditCalculatorPage.xaml",
+              "RelativeToolTip": "zd4_YanitzkiAnton\\Views\\CreditCalculatorPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-11T05:52:08.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CurrencyRatesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-12\\Desktop\\Yanitzki\\zd4_YanitzkiAnton\\zd4_YanitzkiAnton\\Views\\CurrencyRatesPage.xaml",
+              "RelativeDocumentMoniker": "zd4_YanitzkiAnton\\Views\\CurrencyRatesPage.xaml",
+              "ToolTip": "C:\\Users\\st310-12\\Desktop\\Yanitzki\\zd4_YanitzkiAnton\\zd4_YanitzkiAnton\\Views\\CurrencyRatesPage.xaml",
+              "RelativeToolTip": "zd4_YanitzkiAnton\\Views\\CurrencyRatesPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-11T05:52:23.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-12\\Desktop\\Yanitzki\\zd4_YanitzkiAnton\\zd4_YanitzkiAnton\\App.xaml",
+              "RelativeDocumentMoniker": "zd4_YanitzkiAnton\\App.xaml",
+              "ToolTip": "C:\\Users\\st310-12\\Desktop\\Yanitzki\\zd4_YanitzkiAnton\\zd4_YanitzkiAnton\\App.xaml",
+              "RelativeToolTip": "zd4_YanitzkiAnton\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-11T05:48:58.84Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 187,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

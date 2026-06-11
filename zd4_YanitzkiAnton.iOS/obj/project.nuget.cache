@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "6a/wRwNJBUU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\st310-12\\Desktop\\Yanitzki\\zd4_YanitzkiAnton\\zd4_YanitzkiAnton.iOS\\zd4_YanitzkiAnton.iOS.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\st310-12\\.nuget\\packages\\system.numerics.vectors\\4.5.0\\system.numerics.vectors.4.5.0.nupkg.sha512",
+    "C:\\Users\\st310-12\\.nuget\\packages\\xamarin.essentials\\1.7.0\\xamarin.essentials.1.7.0.nupkg.sha512",
+    "C:\\Users\\st310-12\\.nuget\\packages\\xamarin.forms\\5.0.0.2196\\xamarin.forms.5.0.0.2196.nupkg.sha512"
+  ],
+  "logs": []
+}

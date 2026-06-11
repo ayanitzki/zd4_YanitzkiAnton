@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zd4_YanitzkiAnton.Views.CreditCalculatorPage"
+             BackgroundColor="White">
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="15">
+
+            <!-- Сумма кредита -->
+            <StackLayout Orientation="Horizontal" HorizontalOptions="FillAndExpand">
+                <Label Text="Сумма кредита:" VerticalOptions="Center" WidthRequest="130" TextColor="Black" />
+                <Entry x:Name="AmountEntry" Keyboard="Numeric" HorizontalOptions="FillAndExpand" TextChanged="OnInputChanged" />
+            </StackLayout>
+
+            <!-- Срок -->
+            <StackLayout Orientation="Horizontal" HorizontalOptions="FillAndExpand">
+                <Label Text="Срок (месяцев):" VerticalOptions="Center" WidthRequest="130" TextColor="Black" />
+                <Entry x:Name="MonthsEntry" Keyboard="Numeric" HorizontalOptions="FillAndExpand" TextChanged="OnInputChanged" />
+            </StackLayout>
+
+            <!-- Вид платежа -->
+            <StackLayout Orientation="Horizontal" HorizontalOptions="FillAndExpand">
+                <Label Text="Вид платежа:" VerticalOptions="Center" WidthRequest="130" TextColor="Black" />
+                <Picker x:Name="PaymentTypePicker" HorizontalOptions="FillAndExpand" Title="Выберите вид" SelectedIndexChanged="OnInputChanged">
+                    <Picker.ItemsSource>
+                        <x:Array Type="{x:Type x:String}">
+                            <x:String>Аннуитетный</x:String>
+                            <x:String>Дифференцированный</x:String>
+                        </x:Array>
+                    </Picker.ItemsSource>
+                    <Picker.SelectedIndex>0</Picker.SelectedIndex>
+                </Picker>
+            </StackLayout>
+
+            <!-- Процентная ставка -->
+            <StackLayout>
+                <Label Text="Процентная ставка:" TextColor="Black" />
+                <Slider x:Name="RateSlider" Minimum="0" Maximum="30" Value="5" ValueChanged="OnSliderValueChanged" />
+                <Label Text="{Binding Source={x:Reference RateSlider}, Path=Value, StringFormat='{0:F0}%'}" 
+                       HorizontalOptions="Center" TextColor="Black" />
+            </StackLayout>
+
+            <!-- Результаты -->
+            <StackLayout Margin="0,20,0,0" Spacing="10">
+                <StackLayout Orientation="Horizontal">
+                    <Label Text="Ежемесячный платеж: " TextColor="Black" />
+                    <Label x:Name="MonthlyPaymentLabel" Text="...." FontAttributes="Bold" TextColor="Black" />
+                </StackLayout>
+
+                <StackLayout Orientation="Horizontal">
+                    <Label Text="Общая сумма: " TextColor="Black" />
+                    <Label x:Name="TotalPaymentLabel" Text="...." FontAttributes="Bold" TextColor="Black" />
+                </StackLayout>
+
+                <StackLayout Orientation="Horizontal">
+                    <Label Text="Переплата: " TextColor="Black" />
+                    <Label x:Name="OverpaymentLabel" Text="...." FontAttributes="Bold" TextColor="Black" />
+                </StackLayout>
+            </StackLayout>
+
+        </StackLayout>
+    </ScrollView>
+</ContentPage>
