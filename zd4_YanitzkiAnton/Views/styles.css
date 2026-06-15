@@ -1,0 +1,88 @@
+﻿contentpage {
+    background-color: #2c303b;
+}
+
+/* Глобальный стиль для всех обычных надписей (Делаем их белыми) */
+label {
+    font-size: 15;
+    color: #ffffff;
+}
+
+
+/* Фирменная кнопка с точным цветом и скруглением углов как на вашем скрине */
+.SignInButton {
+    background-color: #f04434;
+    color: #ffffff;
+    font-size: 16;
+    font-weight: bold;
+    border-radius: 6; /* Округлые края как на примере Welcome */
+    height: 48;
+    text-transform: none;
+}
+
+/* Вывод фамилии на черном фоне с белым текстом (Пункт 3 задания) */
+.UserTitleLabel {
+    background-color: #2c303b; /* Глубокий черный цвет подложки */
+    color: #ffffff; /* Белый цвет букв фамилии */
+    font-size: 16;
+    font-weight: bold;
+    border-radius: 6; /* Одинаковое скругление с кнопкой */
+    height: 48;
+}
+
+
+/* Белый плоский контейнер для полей ввода и результатов расчета */
+.inputFrame {
+    background-color: #ffffff;
+    border-radius: 4;
+    has-shadow: false;
+    padding: 15 20;
+}
+
+/* Тонкая серая линия-разделитель внутри белой карточки */
+.inputDivider {
+    height-request: 1;
+    background-color: #ffffff;
+    margin: 8 0;
+}
+
+/* Текст внутри белых полей ввода (Entry) */
+entry {
+    font-size: 16;
+    color: #ffffff; /* Темный текст для хорошей читаемости */
+    background-color: #2c303b;
+    margin: 0;
+}
+
+/* Текст внутри выпадающих списков (Picker) */
+picker {
+    font-size: 16;
+    color: #ffffff;
+    background-color: #2c303b;
+}
+
+.welcomeContainer {
+    background-color: #2c303b;
+}
+
+.welcomeHeader {
+    font-size: 24;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.grayText {
+    color: #bdc3c7;
+    font-size: 13;
+}
+
+.whiteText {
+    color: #bdc3c7;
+    font-size: 13;
+}
+
+datepicker {
+    font-size: 16px;
+    color: #2c303b; /* Темный текст даты для контраста */
+    background-color: #ffffff; /* Белая аккуратная подложка для выбора даты */
+}
